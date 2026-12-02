@@ -1,0 +1,17 @@
+{
+  "client_id": "https://topkustom-design.github.io/videolab-conexion/higgsfield.json",
+  "client_name": "Video Lab",
+  "redirect_uris": [
+    "http://localhost:3000/api/higgsfield/callback",
+    "http://127.0.0.1:3000/api/higgsfield/callback",
+    "https://macbook-air-de-jesus-1.tail66fc1c.ts.net/api/higgsfield/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
